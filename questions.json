@@ -1,0 +1,177 @@
+{
+  "heading": "Adding and Subtracting Capacities",
+  "topics": [
+    {
+        "heading": "Adding and Subtracting Capacities",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "3 L + 0.5 L = ?",
+    "options": [
+      { "text": "3250 mL" },
+      { "text": "3350 mL" },
+      { "text": "3450 mL" },
+      { "text": "3500 mL" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": "Find the total capacity?<br><img width='45%' src='./assests/images/13.png'>",
+    "options": [
+      { "text": "400 mL" },
+      { "text": "600 mL" },
+      { "text": "800 mL" },
+      { "text": "1000 mL" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Find the total capacity?<br><img width='45%' src='./assests/images/14.png'>",
+    "options": [
+      { "text": "1200 mL" },
+      { "text": "1300 mL" },
+      { "text": "1400 mL" },
+      { "text": "1500 mL" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "4.5 L - 2000 mL = ?",
+    "options": [
+      { "text": "2500 mL" },
+      { "text": "2000 mL" },
+      { "text": "1500 mL" },
+      { "text": "1000 mL" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "How much is left?<br><img width='45%' src='./assests/images/15.png'>",
+    "options": [
+      { "text": "400 mL" },
+      { "text": "500 mL" },
+      { "text": "700 mL" },
+      { "text": "900 mL" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": "How much is left?<br><img width='45%' src='./assests/images/16.png'>",
+    "options": [
+      { "text": "700 mL" },
+      { "text": "800 mL" },
+      { "text": "900 mL" },
+      { "text": "1000 mL" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": "A jug has 3 L of juice. You drink 700 mL. How much is left?<br><img width='45%' src='./assests/images/17.png'>",
+    "options": [
+      { "text": "2000 mL" },
+      { "text": "2100 mL" },
+      { "text": "2200 mL" },
+      { "text": "2300 mL" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": "A tank contains 9 L. If 2 L is removed, how much is left?<br><img width='45%' src='./assests/images/18.png'>",
+    "options": [
+      { "text": "4 L" },
+      { "text": "5 L" },
+      { "text": "6 L" },
+      { "text": "7 L" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "A bucket has 15 L. You pour out 4.5 L. How much remains?<br><img width='45%' src='./assests/images/19.png'>",
+    "options": [
+      { "text": "6.5 L" },
+      { "text": "7.5 L" },
+      { "text": "8.5 L" },
+      { "text": "10.5 L" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": "A family buys two milk packets of 1.5 L each and a juice box of 400 mL. How much is total?<br><img width='45%' src='./assests/images/20.png'>",
+    "options": [
+      { "text": "1.5 L" },
+      { "text": "2 L" },
+      { "text": "2.5 L" },
+      { "text": "3.4 L" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": "A tank holds 20 L. If 8500 mL is removed, how much is left?<br><img width='45%' src='./assests/images/21.png'>",
+    "options": [
+      { "text": "9.5 L" },
+      { "text": "10.5 L" },
+      { "text": "11.5 L" },
+      { "text": "12.5 L" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "A bucket with 12 L of water. 5 L is used for cleaning. How much water is left?<br><img width='45%' src='./assests/images/22.png'>",
+    "options": [
+      { "text": "7 L" },
+      { "text": "8 L" },
+      { "text": "9 L" },
+      { "text": "6 L" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "A jug of 3 L juice. 650 mL is poured into glass. How much juice is left in the Jug?<br><img width='45%' src='./assests/images/23.png'>",
+    "options": [
+      { "text": "2150 mL" },
+      { "text": "2200 mL" },
+      { "text": "2250 mL" },
+      { "text": "2350 mL" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": "A can of oil 7 L. 4.5 L is used for cooking. How much oil remains?<br><img width='45%' src='./assests/images/24.png'>",
+    "options": [
+      { "text": "2.5 L" },
+      { "text": "3 L" },
+      { "text": "3.5 L" },
+      { "text": "4.5 L" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "A jug of 4 L milk. 2.2 L is poured out. How much is left?<br><img width='45%' src='./assests/images/25.png'>",
+    "options": [
+      { "text": "1.8 L" },
+      { "text": "2 L" },
+      { "text": "2.2 L" },
+      { "text": "0.2 L" }
+    ],
+    "answer": 0
+  }
+]
+
+
+      }
+  ]
+}
